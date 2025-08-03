@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Travelguide Colònia de Sant Jordi</title>
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#0077b6" />
+<style>
+    body { font-family: 'Segoe UI', sans-serif; margin: 0; padding: 0; background: #f4f6f9; color: #333; }
+    header { background: linear-gradient(45deg, #0077b6, #0096c7); color: white; text-align: center; padding: 20px; font-size: 1.4em; font-weight: bold; box-shadow: 0 4px 6px rgba(0,0,0,0.2); }
+    nav { position: fixed; bottom: 0; width: 100%; display: flex; background: #0077b6; justify-content: space-around; padding: 10px 0; box-shadow: 0 -2px 6px rgba(0,0,0,0.2); }
+    nav a { color: white; text-decoration: none; font-size: 14px; text-align: center; flex: 1; transition: background 0.3s; padding: 5px; }
+    nav a:hover { background: #0096c7; border-radius: 8px; }
+    nav a i { display: block; font-size: 18px; margin-bottom: 4px; }
+    .container { padding: 20px; margin-bottom: 80px; }
+    .tab { display: none; animation: fadeIn 0.4s ease-in-out; }
+    .tab.active { display: block; }
+    h2 { color: #0077b6; margin-bottom: 10px; }
+    ul, ol { margin-left: 20px; }
+    a.btn { display: inline-block; padding: 12px 18px; margin: 8px 0; background: #0077b6; color: white; text-decoration: none; border-radius: 6px; box-shadow: 0 3px 6px rgba(0,0,0,0.15); font-weight: bold; transition: background 0.3s; }
+    a.btn:hover { background: #0096c7; }
+    @keyframes fadeIn { from {opacity:0;} to {opacity:1;} }
+</style>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+<script>
+    if ('serviceWorker' in navigator) {
+        navigator.serviceWorker.register('service-worker.js')
+        .then(() => console.log('Service Worker registriert'));
+    }
+    function showTab(tabId) {
+        document.querySelectorAll('.tab').forEach(tab => tab.classList.remove('active'));
+        document.getElementById(tabId).classList.add('active');
+    }
+</script>
+</head>
+<body>
+<header>Colònia de Sant Jordi – Family Travelguide</header>
+
+<div class="container">
+    <div id="start" class="tab active">
+        <h2>Willkommen</h2>
+        <p>Urlaub vom 04.–14.08.2025<br>10 Tage voller Abenteuer, Strände und leckerem Essen!</p>
+    </div>
+
+    <div id="aktivitaeten" class="tab">
+        <h2>Tagesplan</h2>
+        <ol>
+            <li><b>04.08:</b> Ankunft & Strand Es Dolç | Dinner: <a href="https://maps.app.goo.gl/gh6Z6jFQHgKqk6bX9" target="_blank">Cassai Beach House</a></li>
+            <li><b>05.08:</b> Playa Es Trenc | Lunch: <a href="https://maps.app.goo.gl/d5StFLd3j8Wv5Zcf7" target="_blank">Port Blau</a></li>
+            <li><b>06.08:</b> Glasboden-Bootstour | Dinner: <a href="https://maps.app.goo.gl/p8MC7nK2u4kM3Lnb7" target="_blank">Sa Foganya</a></li>
+            <li><b>07.08:</b> Familienradtour | Lunch: <a href="https://maps.app.goo.gl/9pQnsHxqP7qD7qFA8" target="_blank">Panaderia Pons</a></li>
+            <li><b>08.08:</b> Cabrera-Nationalpark | Dinner: <a href="https://maps.app.goo.gl/YKkMjvwKX6fSp2p78" target="_blank">5illes Beach & Sun</a></li>
+            <li><b>09.08:</b> Safari Zoo Cala Millor | Lunch: <a href="https://maps.app.goo.gl/Xv2RCgDZG6UKQ2zY6" target="_blank">Can Gust</a></li>
+            <li><b>10.08:</b> Palma City & Kathedrale | Dinner: <a href="https://maps.app.goo.gl/DChSmQFsM6wJYJru9" target="_blank">Duke Restaurant</a></li>
+            <li><b>11.08:</b> Aquarium Palma | Lunch: <a href="https://maps.app.goo.gl/njpBYr2pxLPXsmK79" target="_blank">Marea Restaurant</a></li>
+            <li><b>12.08:</b> Cuevas del Drach | Dinner: <a href="https://maps.app.goo.gl/yvwnR2nk2CpQH2zj8" target="_blank">Quince Restaurante</a></li>
+            <li><b>13.08:</b> Strandtag & Eis bei <a href="https://maps.app.goo.gl/9A8oF3BrKuN2iKrN7" target="_blank">Gelats Artesans</a></li>
+        </ol>
+    </div>
+
+    <div id="ausfluege" class="tab">
+        <h2>Top Ausflüge</h2>
+        <p><a class="btn" href="https://maps.app.goo.gl/YrNG6ezp9Z7zU3Eq7" target="_blank">Cabrera Nationalpark</a></p>
+        <p><a class="btn" href="https://maps.app.goo.gl/4NG6BBpJ7uSMybnD7" target="_blank">Aquarium Palma</a></p>
+        <p><a class="btn" href="https://maps.app.goo.gl/ZJixK1e1kz6RnP8d8" target="_blank">Safari Zoo Cala Millor</a></p>
+        <p><a class="btn" href="https://maps.app.goo.gl/tqK9SwEWB6bHsTtA9" target="_blank">Palma City & Kathedrale</a></p>
+        <p><a class="btn" href="https://maps.app.goo.gl/jmswhHUN2XKoS8ZV9" target="_blank">Cuevas del Drach</a></p>
+    </div>
+
+    <div id="essen" class="tab">
+        <h2>Empfohlene Restaurants</h2>
+        <ul>
+            <li><a href="https://maps.app.goo.gl/gh6Z6jFQHgKqk6bX9" target="_blank">Cassai Beach House</a> – Mediterran, Kindergerichte</li>
+            <li><a href="https://maps.app.goo.gl/d5StFLd3j8Wv5Zcf7" target="_blank">Port Blau</a> – Paella & Hafenblick</li>
+            <li><a href="https://maps.app.goo.gl/9A8oF3BrKuN2iKrN7" target="_blank">Gelats Artesans</a> – Eisgenuss</li>
+        </ul>
+    </div>
+</div>
+
+<nav>
+    <a href="#" onclick="showTab('start')"><i class="fas fa-home"></i>Start</a>
+    <a href="#" onclick="showTab('aktivitaeten')"><i class="fas fa-calendar-alt"></i>Plan</a>
+    <a href="#" onclick="showTab('ausfluege')"><i class="fas fa-map-marked-alt"></i>Ausflüge</a>
+    <a href="#" onclick="showTab('essen')"><i class="fas fa-utensils"></i>Essen</a>
+</nav>
+
+<script>
+    window.addEventListener('offline', () => {
+        alert('Sie sind offline. Einige Inhalte sind möglicherweise nicht verfügbar.');
+    });
+</script>
+
+</body>
+</html>
